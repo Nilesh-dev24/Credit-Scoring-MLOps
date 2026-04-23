@@ -1,0 +1,19 @@
+# Virtual Environment
+venv/
+.env
+
+# Data Files (Crucial: do not upload giant CSVs)
+data/
+*.csv
+
+# MLflow logs and tracking data
+mlruns/
+mlflow.db
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Local Model Files
+*.pkl
+*.joblib
